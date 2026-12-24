@@ -13,9 +13,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hi there! I'm Shir and I'm a third year CS - AI major at McGill University 🍁
+Hi there! I'm Shir and I'm a fourth year CompSci - AI Bsc major at McGill University 🍁
 - I'm currently working part time as a developer for (https://shlomitofir.com) 👩🏻‍💻
-- My skills include Java, C, Python, Git, Math, Linux OS 🧠
-- I'm currently learning Monte Carlo Search Trees to understand AI better 🌱
+- My skills include coding in Java and Python, Claude and Copilot, and LLMs and ML 🧠
+- I'm currently on an exchange semester abroad at the University of Hong Kong 🌏
 - I'm looking for a soft eng internship for summer 2027 ☀️
 - You can reach me at shir.steiner@gmail.com ✉️
